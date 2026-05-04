@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="CommonModule.мсп_HTTPСервер" id="e8cb35d9-2959-4777-b2d1-054043ed3651" configVersion="c7595a1ba0dc387b5aadca0f029e7f176bcb7b93"/>
+		<Metadata name="CommonModule.мсп_HTTPСервер.Module" id="e8cb35d9-2959-4777-b2d1-054043ed3651.0" configVersion="f7dbb88cdd0e2a2f0606557f735674e88c31a11d"/>
+		<Metadata name="Configuration.mcp" id="d87fd6b9-da7e-48dc-baa5-e69c28026365" configVersion="c12a1315c6342b2ff550a4c2715986cb2dc029c0"/>
+		<Metadata name="HTTPService.мсп_HTTP" id="16224909-d56b-4066-8a05-85d62b185d11" configVersion="1ff22341bb7fb4c607f13f053804011f30b9b543">
+			<Metadata name="HTTPService.мсп_HTTP.URLTemplate.exec.Method.POST" id="1573acf3-eb36-4625-b391-8b84f3103e02"/>
+			<Metadata name="HTTPService.мсп_HTTP.URLTemplate.exec" id="519bb05d-acfc-468e-9fce-59cf64991995"/>
+			<Metadata name="HTTPService.мсп_HTTP.URLTemplate.query.Method.POST" id="caebdd4b-130d-47a5-a71a-9c6675dbec05"/>
+			<Metadata name="HTTPService.мсп_HTTP.URLTemplate.query" id="f1a5254e-f0e6-4ce3-ae82-1ff5a8140c65"/>
+		</Metadata>
+		<Metadata name="HTTPService.мсп_HTTP.Module" id="16224909-d56b-4066-8a05-85d62b185d11.0" configVersion="8cfd12ea1f9b166fc6f538efde880df67c8b4d01"/>
+		<Metadata name="Language.Русский" id="5fce5e5e-028f-4ffe-8650-a72b26cd9fd6" configVersion="75338177543575215ad3aea7e9a0003d6b688aca"/>
+		<Metadata name="Role.мсп_ОсновнаяРоль" id="ea21c6fd-fad7-47f4-836c-3f701628244d" configVersion="01112e558273134eae79a4641093a412d3bffed9"/>
+		<Metadata name="Role.мсп_ОсновнаяРоль.Rights" id="ea21c6fd-fad7-47f4-836c-3f701628244d.0" configVersion="c03115f97b0e15de5912b319a1b3f2d0eea0bc0d"/>
+		<Metadata name="Subsystem.мсп" id="395bed6e-4d14-44eb-b4ec-71db18203eb6" configVersion="639d1c9b24ea9e802392893f9acccb2998f24f6a"/>
+	</ConfigVersions>
+</ConfigDumpInfo>

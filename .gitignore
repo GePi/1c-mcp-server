@@ -1,0 +1,25 @@
+# Python (mcp-server)
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Локальные настройки разработчика и Claude Code
+CLAUDE.md
+.claude/
+
+# Локальное ТЗ конкретного внедрения — не часть публичного контракта
+ТЗ/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
